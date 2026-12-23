@@ -1,10 +1,10 @@
 {
-  "code": 9024008,
-  "name": "3.8.1",
-  "size": 18480646,
-  "url": "https://callrecorder.skvalex.com/files/e9f14d11/CallRecorder_v.3.8.1.apk",
-  "md5": "e9f14d11a120127a95f292c77d4131a6",
-  "sha256": "244d5970e407ed0fb0cdf99d2bad0d665bc927fe93ef8a20419b60e9a91b2480",
+  "code": 9024009,
+  "name": "3.8.2",
+  "size": 18564171,
+  "url": "https://callrecorder.skvalex.com/files/25942382/CallRecorder_v.3.8.2.apk",
+  "md5": "25942382c726b3a21a392c9a08ed7c98",
+  "sha256": "5c254fc788b0af9db12513b3c5d8d90abefc793658a1d8d9e739fe722288f150",
   "channel": "stable",
-  "changelogUrl": "https://raw.githubusercontent.com/skvalex/callrecorder/updates/changelog/9024008.json"
+  "changelogUrl": "https://raw.githubusercontent.com/skvalex/callrecorder/updates/changelog/9024009.json"
 }
